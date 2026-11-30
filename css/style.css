@@ -30,7 +30,7 @@ html {scroll-behavior: smooth;}
 #menu ul li dl dd{padding:0 0 18px;}
 #menu ul li dl dd:last-child{padding:0;}
 #menu ul li dl dd a{display:block; font-size:16px; line-height:1.2; word-break:keep-all; transition:all .3s linear;color: rgba(255, 255, 255, 0.80);font-weight: 300;letter-spacing: 0;}
-#menu ul li dl dd a:hover {color: #fff;}
+#menu ul li dl dd a:hover {color: #7db5ff;}
 #header.up #menu ul li dl{visibility:visible; opacity:1; height:290px;}
 
 #menuArea {display:none; position:fixed; top:0; right:0; z-index:99999999999999; height:100%; width:420px;}
@@ -594,7 +594,9 @@ padding: 30px;flex-direction: column;align-items: flex-start;gap: 5px;flex: 1 0 
 .company_cont05 .gf_list{position:absolute;top:0;bottom:0;width:250px;display:flex;flex-direction:column;justify-content:center;z-index:3;}
 .company_cont05 .gf_left{left:0;}
 .company_cont05 .gf_right{right:0;width:280px;}
-.company_cont05 .gf_list li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 6px;border-bottom:1px dashed rgba(255, 255, 255, 0.16);opacity:.8;cursor:pointer;transition:all .3s;}
+.company_cont05 .gf_list li{border-bottom:1px dashed rgba(255, 255, 255, 0.16);opacity:.8;transition:all .3s;}
+.company_cont05 .gf_list li a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 6px;}
+
 .company_cont05 .gf_list li .logo{color:#FFF;font-size:13px;font-weight:700;letter-spacing:0.2px;white-space:nowrap;transition:all .3s;}
 .company_cont05 .gf_list li .logo img{display:block;max-width:100px;max-height:18px;filter:brightness(0) invert(1);}
 .company_cont05 .gf_list li .loc{color:#FFF;font-size:13px;line-height:16px;white-space:nowrap;text-align:right;}
@@ -615,10 +617,14 @@ padding: 30px;flex-direction: column;align-items: flex-start;gap: 5px;flex: 1 0 
 .company_cont05 .gf_marquee{flex:1;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);}
 .company_cont05 .gf_marquee ul{display:flex;width:max-content;animation:gf_flow 50s linear infinite;}
 .company_cont05 .gf_marquee li{padding:0 22px;color:rgba(255, 255, 255, 0.55);font-size:15px;font-weight:700;line-height:30px;white-space:nowrap;transition:color .3s;display: flex; align-items: center;}
+.company_cont05 .gf_marquee li img{display:block;max-height:22px;filter:brightness(0) invert(1);opacity:.6;transition:opacity .3s;}
+.company_cont05 .gf_marquee li a{display:block;}
+.company_cont05 .gf_marquee li a:hover img,
+.company_cont05 .gf_marquee li a:focus img{opacity:1 !important;}
 
 .company_cont05 .gf_korea:hover .gf_marquee ul{animation-play-state:paused;}
 .company_cont05 .gf_korea.active .gf_marquee li{color:#FFF;}
-.company_cont05 .gf_korea.active .gf_marquee li img{opacity:1;}
+.company_cont05 .gf_korea.active .gf_marquee li img{opacity:.8;}
 
 @keyframes gf_blink{0%,100%{opacity:.55;} 50%{opacity:1;}}
 @keyframes gf_ripple{0%{opacity:.9;transform:scale(.3);} 100%{opacity:0;transform:scale(1.4);}}
@@ -647,7 +653,7 @@ padding: 30px;flex-direction: column;align-items: flex-start;gap: 5px;flex: 1 0 
     .company_cont05 .gf_stage{column-gap:20px;margin:25px 0 0;}
     .company_cont05 .gf_mapwrap{margin:0 0 15px;}
     .company_cont05 .gf_pin_label{font-size:10px;padding:2px 6px;}
-    .company_cont05 .gf_list li{padding:7px 4px;}
+    .company_cont05 .gf_list li a{padding:7px 4px;}
     .company_cont05 .gf_list li .logo{font-size:12px;}
     .company_cont05 .gf_list li .loc{font-size:12px;}
     .company_cont05 .gf_korea{flex-direction:column;align-items:flex-start;gap:12px;margin:25px 0 0;padding:20px 0 0;}
