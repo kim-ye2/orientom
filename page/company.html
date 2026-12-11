@@ -82,6 +82,7 @@
                                 <dd><a href="/page/company.html#partners">Partners</a></dd>
                                 <dd><a href="/page/board_list.html">Publications</a></dd>
                                 <dd><a href="/page/gallery_list.html">Media</a></dd>
+                                <dd><a href="/page/company.html#contact-us">Contact Us</a></dd>
                             </dl>
                         </li>
                     </ul>
@@ -141,6 +142,7 @@
                             <li><a href="/page/company.html#partners">Partners</a></li>
                             <li><a href="/page/board_list.html">Publications</a></li>
                             <li><a href="/page/gallery_list.html">Media</a></li>
+                            <li><a href="/page/company.html#contact-us">Contact Us</a></li>                            
                         </ul>
                     </li>
                 </ul>
@@ -163,8 +165,9 @@
                     <a href="#business-model">
                         <h3>Business model</h3>
                         <p>
-                            Business Model page test.<br/>
-                            Please enter a description.
+                           Orientom Quantum<br/>
+                           Algorithm Business Model
+
                         </p>
                     </a>
                     <a href="#leadership">
@@ -177,17 +180,23 @@
                     <a href="#roadmap">
                         <h3>Roadmap</h3>
                         <p>
-                            Roadmap page test.<br/>
-                            Please enter a description.
+                            ORIENTOM Roadmap to 2030
                         </p>
                     </a>
                     <a href="#partners">
                         <h3>Partners</h3>
                         <p>
-                            Partners page test<br/>
-                            Please enter a description.
+                            Led by Distinguished<br/>
+                            Industry Veterans
                         </p>
                     </a>
+                    <a href="#contact-us">
+                        <h3>Contact Us</h3>
+                        <p>
+                            Orientom's location and<br/>
+                            contact information
+                        </p>
+                    </a>                    
                 </div>
 
                 <div class="rightcont">
@@ -294,42 +303,42 @@
                     <!--03-->
                     <div class="cont_box company_cont03" id="leadership">
                         <h4>Leadership</h4>
-                        <ul  data-aos="fade-up" data-aos-duration="1500" data-aos-delay="100">
+                        <ul data-aos="fade-up" data-aos-duration="1500" data-aos-delay="100">
                             <li>
-                                <p class="thumb">
-                                    <img src="../images/user_none.png" alt="">
-                                </p>
-                                <p class="name">
-                                    Seunghyun Bang,<br/>
-                                    <span>방승현</span>
-                                </p>
-                                <p class="affi">
-                                    - Founder & CEO, KQIA 의장
-                                </p>
+                                <p class="thumb"><img src="../images/leader01.png" alt="Seunghyun Bang"></p>
+                                <p class="name">Seunghyun Bang<br/><span>방승현</span></p>
+                                <p class="affi">- Founder &amp; CEO</p>
+                                <p class="career">Yonsei University · Hyundai Securities · QED-C Committee Member · SEOUL &amp; Sejong Advisory Board Member · Chairman of KQIA</p>
                             </li>
                             <li>
-                                <p class="thumb">
-                                    <img src="../images/user_none.png" alt="">
-                                </p>
-                                <p class="name">
-                                    Keun Woo Lee, Ph.D.<br/>
-                                    <span>이근우</span>
-                                </p>
-                                <p class="affi">
-                                    - VP/CSO
-                                </p>
+                                <p class="thumb"><img src="../images/leader02.png" alt="Keun Woo Lee"></p>
+                                <p class="name">Keun Woo Lee, Ph.D.<br/><span>이근우</span></p>
+                                <p class="affi">- Vice President &amp; CSO</p>
+                                <p class="career">SNU · Quantum Chemistry · AI Drug Design · University of Houston · UC Berkeley · KQC</p>
                             </li>
                             <li>
-                                <p class="thumb">
-                                    <img src="../images/user_none.png" alt="">
-                                </p>
-                                <p class="name">
-                                   Ungsik Yu, Ph.D.<br/>
-                                    <span>유웅식</span>
-                                </p>
-                                <p class="affi">
-                                   - CTO
-                                </p>
+                                <p class="thumb"><img src="../images/leader03.png" alt="Ungsik Yu"></p>
+                                <p class="name">Ungsik Yu, Ph.D.<br/><span>유웅식</span></p>
+                                <p class="affi">- CTO &amp; Director of Quantum Research Institute</p>
+                                <p class="career">SNU · Quantum Chemistry · SAIT · LG Chem · KISS · Qunova · Baobab Aibio</p>
+                            </li>
+                            <li>
+                                <p class="thumb"><img src="../images/leader04.png" alt="Lilia Tightiz"></p>
+                                <p class="name">Lilia Tightiz, Ph.D.</p>
+                                <p class="affi">- Professor, Sejong University</p>
+                                <p class="career">Power Grid · Azad University · Gachon University</p>
+                            </li>
+                            <li>
+                                <p class="thumb"><img src="../images/leader05.png" alt="Renaud Béchade"></p>
+                                <p class="name">Renaud Béchade, M.S.</p>
+                                <p class="affi">- Director of Quantum Finance</p>
+                                <p class="career">Tokyo · Shinhan Investment Securities · KB Securities · Anzaet · HSBC Hong Kong · J.P. Morgan</p>
+                            </li>
+                            <li>
+                                <p class="thumb"><img src="../images/leader06.png" alt="Jaean Yu"></p>
+                                <p class="name">Jaean Yu</p>
+                                <p class="affi">- Global Business Manager</p>
+                                <p class="career">Douzone B&amp;F · KE-QSTCC · Korea University · Major in Industrial Engineering</p>
                             </li>
                         </ul>
 
@@ -429,7 +438,7 @@
                             </div>
                         </div>
                     </div>
-                    <script>
+                   <script>
                         /* Partners - Global Footprint 지도 */
                         document.addEventListener('DOMContentLoaded', function () {
                             var box = document.querySelector('.company_cont05');
@@ -447,8 +456,8 @@
                             var Y_TOP = my(80), Y_BOT = my(-58);
                             function project(lat, lon) { return { x: (lon + 180) / 360 * 100, y: (Y_TOP - my(lat)) / (Y_TOP - Y_BOT) * 100 }; }
 
-                            // 핀 생성 (data-loc 기준으로 묶음)
-                            var pins = {}, order = [];
+                            // 핀 생성 (같은 data-loc 는 핀 1개로 묶음)
+                            var pins = {};
                             function addPin(el, hq) {
                                 var loc = el.getAttribute('data-loc');
                                 if (pins[loc]) return;
@@ -465,7 +474,6 @@
                                 btn.innerHTML = '<i></i><span class="gf_pin_label">' + city + '</span>';
                                 pinsEl.appendChild(btn);
                                 pins[loc] = btn;
-                                order.push(loc);
                             }
                             items.forEach(function (li) { addPin(li); });
                             addPin(korea, true);
@@ -498,7 +506,7 @@
                                     var p = pinXY(o.li.getAttribute('data-loc'));
                                     o.path.setAttribute('d', 'M' + sx + ' ' + sy + 'L' + p.x + ' ' + p.y);
                                 });
-                                if (current && current !== 'seoul') drawArc(current);
+                                if (curLoc && curLoc !== 'seoul') drawArc(curLoc);
                             }
                             function drawArc(loc) {
                                 var a = pinXY('seoul'), b = pinXY(loc);
@@ -513,14 +521,22 @@
                                 arc.style.strokeDashoffset = 0;
                             }
 
-                            // 활성화
-                            var current = null;
-                            function setActive(loc) {
-                                if (current === loc) return;
-                                current = loc;
-                                box.classList.toggle('has_active', !!loc);
-                                items.forEach(function (li) { li.classList.toggle('active', li.getAttribute('data-loc') === loc); });
-                                lines.forEach(function (o) { o.path.classList.toggle('on', o.li.getAttribute('data-loc') === loc); });
+                            // 활성화 (key : 기업은 'i0','i1'… 개별 / 핀·서울은 loc 이름)
+                            var current = null, curLoc = null;
+                            function setActive(key) {
+                                if (current === key) return;
+                                current = key;
+                                var only = null, loc = null;
+                                if (key && key.charAt(0) === 'i' && items[+key.slice(1)]) {
+                                    only = items[+key.slice(1)];             // 기업 1개만
+                                    loc = only.getAttribute('data-loc');
+                                } else {
+                                    loc = key;                               // 핀 / 서울
+                                }
+                                curLoc = loc;
+                                box.classList.toggle('has_active', !!key);
+                                items.forEach(function (li) { li.classList.toggle('active', only ? li === only : !!loc && li.getAttribute('data-loc') === loc); });
+                                lines.forEach(function (o) { o.path.classList.toggle('on', only ? o.li === only : !!loc && o.li.getAttribute('data-loc') === loc); });
                                 Object.keys(pins).forEach(function (k) { pins[k].classList.toggle('active', k === loc); });
                                 korea.classList.toggle('active', loc === 'seoul');
                                 arc.classList.remove('on');
@@ -529,19 +545,18 @@
 
                             // 마우스오버 / 포커스
                             var hovering = false;
-                            function bind(el, loc) {
-                                el.addEventListener('mouseenter', function () { hovering = true; setActive(loc); });
+                            function bind(el, key) {
+                                el.addEventListener('mouseenter', function () { hovering = true; setActive(key); });
                                 el.addEventListener('mouseleave', function () { hovering = false; setActive(null); });
-                                el.addEventListener('focusin', function () { setActive(loc); });
+                                el.addEventListener('focusin', function () { setActive(key); });
                                 el.addEventListener('focusout', function () { setActive(null); });
                             }
-                            items.forEach(function (li) { bind(li, li.getAttribute('data-loc')); });
+                            items.forEach(function (li, i) { bind(li, 'i' + i); });
                             Object.keys(pins).forEach(function (k) { bind(pins[k], k); });
                             bind(korea, 'seoul');
 
-                            // 국내 파트너 무한 흐름 (복제)
+                            // 국내 파트너 무한 흐름 (복제본은 탭 이동/스크린리더 제외)
                             var mq = korea.querySelector('.gf_marquee ul');
-                           // 기존 : mq.innerHTML += mq.innerHTML;
                             [].slice.call(mq.children).forEach(function (li) {
                                 var c = li.cloneNode(true);
                                 c.setAttribute('aria-hidden', 'true');
@@ -549,9 +564,8 @@
                                 mq.appendChild(c);
                             });
 
-
-
-                            // 자동 순환 (화면에 보일 때만, 마우스오버 시 정지)
+                            // 자동 순환 : 기업 1개씩 → 마지막에 서울 (화면에 보일 때만, 마우스오버 시 정지)
+                            var order = items.map(function (li, i) { return 'i' + i; }).concat('seoul');
                             var idx = -1, timer = null;
                             var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
                             function tick() {
@@ -572,6 +586,28 @@
                             else window.addEventListener('resize', drawLines);
                         });
                     </script>
+
+
+                    <!--06-->
+                    <div class="cont_box company_cont06" id="contact-us">
+                        <div class="ct_top">
+                            <h4>Contact Us</h4>
+                            <div class="gmap">
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m5!3m3!1m2!1s0x357ca46b25e7b1ef%3A0xb16c612f41c5ba7d!2sORIENTOM!5e0!3m2!1sen!2skr!4v1796965454481!5m2!1sen!2skr"  style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                            </div>
+
+
+                        </div>
+                        <div class="ct_btm">
+                            <ul class="ct_info">
+                                <li><span>E-mail</span><a href="mailto:contact@orientom.com">contact@orientom.com</a></li>
+                                <li><span>Address</span><p>Parnas Tower 29th Floor 521 Teheran-ro, Gangnam-gu, Seoul 06164, Korea</p></li>
+                                
+                            </ul>
+                            <a href="/page/contact.html" class="ct_btn">Contact</a>
+                        </div>
+                    </div>
+
 
                 </div>
             </div>  
