@@ -21,16 +21,16 @@ html {scroll-behavior: smooth;}
 
 
 #menu{width:100%;  height:100px;}
-#menu ul{display: flex;justify-content: center;gap: 80px;;}
+#menu ul{display: flex;justify-content: center;gap: 0;;}
 #menu ul li{height:100px;position:relative}
-#menu ul li > a{display:block;text-align:center; width:100%;font-size: 19px;  color:#fff; line-height:120%; transition:all .3s linear;font-weight:500;line-height:100px;}
+#menu ul li > a{display:block;text-align:left; width:100%;font-size: 19px;  color:#fff; line-height:120%; transition:all .3s linear;font-weight:500;line-height:100px;padding-right:80px}
 #menu ul li:hover > a{color:#ccc !important;}
-#menu ul li dl{text-align:center; padding:30px 0 0; min-width:130px;visibility:hidden; opacity:0; height: 0; transform-origin: top; overflow:hidden; transition:all .4s; position:absolute; left:50%; top:100px; width:100%;transform: translate(-50% , 0);}
+#menu ul li dl{text-align:center; padding:30px 0 0; width:100px;visibility:hidden; opacity:0; height: 0; transform-origin: top; overflow:hidden; transition:all .4s; position:absolute; left:0; top:100px;}
 /* #menu ul li dl.on{opacity:1; height:120px;visibility:visible;} */
 #menu ul li dl dd{padding:0 0 18px;}
 #menu ul li dl dd:last-child{padding:0;}
-#menu ul li dl dd a{display:block; font-size:16px; line-height:1.2; word-break:keep-all; transition:all .3s linear;color: rgba(255, 255, 255, 0.80);font-weight: 300;letter-spacing: 0;}
-#menu ul li dl dd a:hover {color: #7db5ff;}
+#menu ul li dl dd a{display:block; font-size:16px; line-height:1.2; word-break:keep-all; transition:all .3s linear;color: rgba(255, 255, 255, 0.80);font-weight: 300;letter-spacing: 0;text-align: left;}
+#menu ul li dl dd a:hover {color: #F36523;}
 #header.up #menu ul li dl{visibility:visible; opacity:1; height:290px;}
 
 #menuArea {display:none; position:fixed; top:0; right:0; z-index:99999999999999; height:100%; width:420px;}
@@ -317,10 +317,10 @@ justify-content: space-between;align-items: flex-start;align-self: stretch;}
 .product .rightcont .product_cont02 .txt{color: #FFF;font-size: 15px;font-weight: 300;line-height: 24px;}
 .product .rightcont .product_cont02 .btm_tbox div{border-top: 1px solid rgba(255, 255, 255, 0.70);display: flex;width: 260px;padding: 15px 5px;color: #FFF;font-size: 14px;font-weight: 300;line-height: 18px;}
 
-.product .rightcont .product_cont03{display: flex; flex-direction: column;     justify-content: space-between;align-items: center;}
-.product .rightcont .product_cont03 h4{color: #FFF;font-size: 25px;font-weight: 700;line-height: 24px; /* 96% */letter-spacing: -0.75px;margin:0 0 12px 0;text-align: center;}
-.product .rightcont .product_cont03 .txt{color: #FFF;font-size: 15px;font-weight: 300;line-height: 24px;text-align: center;}
-.product .rightcont .product_cont03 .btm_tbox div{display: flex;width: 510px;justify-content: center;align-items: center;gap: 10px;border-bottom: 1px solid rgba(255, 255, 255, 0.70);color: rgba(255, 255, 255, 0.80);text-align: center;font-size: 15px;font-weight: 600;line-height: 41px; /* 273.333% */letter-spacing: -0.45px;}
+.product .rightcont .product_cont03{display: flex; flex-direction: column;     justify-content: space-between;    align-items: flex-start;}
+.product .rightcont .product_cont03 h4{color: #FFF;font-size: 25px;font-weight: 700;line-height: 24px; /* 96% */letter-spacing: -0.75px;margin:0 0 12px 0;}
+.product .rightcont .product_cont03 .txt{color: #FFF;font-size: 15px;font-weight: 300;line-height: 24px;}
+.product .rightcont .product_cont03 .btm_tbox div{display: flex;width: 510px;justify-content: flex-start;align-items: center;gap: 10px;border-bottom: 1px solid rgba(255, 255, 255, 0.70);color: rgba(255, 255, 255, 0.80);font-size: 15px;font-weight: 600;line-height: 41px; /* 273.333% */letter-spacing: -0.45px;}
 
 .product .rightcont .product_cont04{display: flex; flex-direction: column;     justify-content: space-between;}
 .product .rightcont .product_cont04 h4{color: #FFF;font-size: 25px;font-weight: 700;line-height: 24px; /* 96% */letter-spacing: -0.75px;margin:0 0 12px 0;}
