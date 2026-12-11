@@ -71,7 +71,7 @@ html {scroll-behavior: smooth;}
         #header .header_in .btns a{right:20px;}
         #header .header_in a.contact{right:76px;}
         #header .header_in .snsbox{ right:180px; gap:5px;}
-        #menu ul{gap:70px;}
+        
 	}
 	@media all and (max-width:980px){
         #header{height:80px;}
