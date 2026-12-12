@@ -304,13 +304,14 @@ justify-content: space-between;align-items: flex-start;align-self: stretch;}
 .product .rightcont .product_cont03{background:url('../images/product_con03.png') center 100% no-repeat; background-size: cover;}
 .product .rightcont .product_cont04{background:url('../images/product_con04.png') center 100% no-repeat; background-size: cover;}
 
-
+.product .rightcont  a.go_btn {border-radius: 5px;border: 1px solid rgba(255,255,255,0.6);display: inline-flex;padding: 9px 15px;justify-content: center;align-items: center;gap: 10px;margin:30px 0 0;color: #FFF;font-size: 15px;font-weight: 400;line-height: 15px; }
+.product .rightcont  a.go_btn img{width:14px;}
+.product .rightcont  a.go_btn:hover, .product .rightcont  a.go_btn:focus {background-color:rgba(255,255,255,0.2);}
 
 .product .rightcont .product_cont01 h4{color: #FFF;font-size: 25px;font-weight: 700;line-height: 24px; }
 .product .rightcont .product_cont01 h5{color: #FFF;font-size: 22px;font-weight: 500;line-height: 44px;margin:10px 0;}
 .product .rightcont .product_cont01 .txt{color: #FFF;font-size: 15px;font-weight: 300;line-height: 24px;}
 .product .rightcont .product_cont01 .txt + .txt {margin:20px 0 0;}
-.product .rightcont .product_cont01 a.go_btn{border-radius: 8px;border: 1px solid #FFF;display: inline-flex;padding: 9px 15px;justify-content: center;align-items: center;gap: 10px;margin:30px 0 0;color: #FFF;font-size: 16px;font-weight: 500;line-height: 16px; /* 100% */letter-spacing: -0.48px;}
 
 .product .rightcont .product_cont02{display: flex; flex-direction: column;     justify-content: space-between;}
 .product .rightcont .product_cont02 h4{color: #FFF;font-size: 25px;font-weight: 700;line-height: 24px; /* 96% */letter-spacing: -0.75px;margin:0 0 12px 0;}
@@ -334,7 +335,7 @@ justify-content: space-between;align-items: flex-start;align-self: stretch;}
     .product .rightcont .product_cont01 h5{font-size: 17px;line-height: 22px;margin:19px 0;}
     .product .rightcont .product_cont01 .txt{font-size: 13px;line-height: 20px;}
     .product .rightcont .product_cont01 .txt br{display: none;}
-    .product .rightcont .product_cont01 a.go_btn{font-size: 14px;line-height: 14px;}
+    .product .rightcont a.go_btn{font-size: 14px;line-height: 14px;}
 
     .product .rightcont .product_cont02 h4{font-size: 20px;line-height: 24px;}
     .product .rightcont .product_cont02 .txt{font-size: 13px;line-height: 20px;}
@@ -355,6 +356,13 @@ justify-content: space-between;align-items: flex-start;align-self: stretch;}
     .product .rightcont .product_cont04 .btm_tbox div{font-size: 13px;font-weight: 600;line-height: 18px;padding:10px;border-radius: 7px;}
 
 }
+/* atom Q */
+
+.product_atomq{background-color: #1B1B1B;;}
+.product_atomq h4{color: #FFF;font-size: 25px;font-weight: 700;line-height: 24px; /* 96% */letter-spacing: -0.75px;margin:0 0 12px 0;}
+.product_atomq .txt{color: #FFF;font-size: 15px;font-weight: 300;line-height: 24px;}
+
+
 
 
 
