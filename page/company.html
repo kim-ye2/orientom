@@ -294,11 +294,123 @@
 
                     <!--02-->
                     <div class="cont_box company_cont02" id="business-model">
-                        <h4>Business model</h4>
-                        <p class="txt">
-                          Please enter a description.
-                        </p>
+                        <h4 data-aos="fade-up" data-aos-duration="1500"><em>Orientom</em> Quantum Algorithm Business Model</h4>
+
+                        <!-- 허니콤 다이어그램 : 위치 = 중심에서 40°씩 회전 배치 -->
+                        <div class="bm_map" data-aos="zoom-in" data-aos-duration="1200">
+                            <svg class="bm_lines" viewBox="0 0 100 100" aria-hidden="true">
+                                <line x1="50.0" y1="35.0" x2="50.0" y2="23.0"/>
+                                <line x1="59.6" y1="38.5" x2="67.4" y2="29.3"/>
+                                <line x1="64.8" y1="47.4" x2="76.6" y2="45.3"/>
+                                <line x1="63.0" y1="57.5" x2="73.4" y2="63.5"/>
+                                <line x1="55.1" y1="64.1" x2="59.2" y2="75.4"/>
+                                <line x1="44.9" y1="64.1" x2="40.8" y2="75.4"/>
+                                <line x1="37.0" y1="57.5" x2="26.6" y2="63.5"/>
+                                <line x1="35.2" y1="47.4" x2="23.4" y2="45.3"/>
+                                <line x1="40.4" y1="38.5" x2="32.6" y2="29.3"/>
+                            </svg>
+                            <ul class="bm_hex">
+                                <li class="c_finance" data-key="finance" style="left:50%;top:13%"><span>Finance</span></li>
+                                <li class="c_traffic" data-key="traffic" style="left:73.8%;top:21.7%"><span>Traffic</span></li>
+                                <li class="c_grid" data-key="grid" style="left:86.4%;top:43.6%"><span>Electric Grid</span></li>
+                                <li class="c_navy" style="left:82%;top:68.5%"><span>Logistics</span></li>
+                                <li class="c_navy" style="left:62.7%;top:84.8%"><span>Drug<br/>Defense</span></li>
+                                <li class="c_navy" style="left:37.3%;top:84.8%"><span>Cyber<br/>Security</span></li>
+                                <li class="c_navy" style="left:18%;top:68.5%"><span>Materials</span></li>
+                                <li class="c_mw" data-key="mw" style="left:13.6%;top:43.6%"><span>Middleware</span></li>
+                                <li class="c_weather" data-key="weather" style="left:26.2%;top:21.7%"><span>Weather<br/>forecasting</span></li>
+                            </ul>
+                            <div class="bm_core"><strong>Atom-<sup>Q™</sup></strong></div>
+                        </div>
+
+                        <!-- 상세 분야 -->
+                        <div class="bm_cards">
+                            <ul data-aos="fade-up" data-aos-duration="1500">
+                                <li class="c_finance" data-key="finance">
+                                    <h5>Financial Services</h5>
+                                    <p>Anti-Money Laundering</p>
+                                    <p>Portfolio Optimization</p>
+                                    <p>Derivatives and Options Pricing</p>
+                                </li>
+                                <li class="c_weather" data-key="weather">
+                                    <h5>Climate prediction</h5>
+                                    <p>Disaster prediction</p>
+                                    <p>Weather forecasting</p>
+                                    <p>Typhoon path prediction</p>
+                                </li>
+                                <li class="c_traffic" data-key="traffic">
+                                    <h5>Traffic</h5>
+                                    <p>Route planning</p>
+                                    <p>Vehicle operation management</p>
+                                    <p>Traffic facility placement</p>
+                                </li>
+                                <li class="c_grid" data-key="grid">
+                                    <h5>Electric Grid</h5>
+                                    <p>Carbon Capture</p>
+                                    <p>Power Grid Management</p>
+                                    <p>Grid Optimization Using Electric Vehicles (EVs)</p>
+                                </li>
+                                <li class="c_mw" data-key="mw">
+                                    <h5>Middleware</h5>
+                                    <p>Quantum algorithm</p>
+                                    <p>Quantum error correction</p>
+                                    <p>Logical quantum processor</p>
+                                    <p>Physical quantum processor</p>
+                                </li>
+                            </ul>
+                            <ul data-aos="fade-up" data-aos-duration="1500" data-aos-delay="100">
+                                <li>
+                                    <h5>Automotive</h5>
+                                    <p>Next-generation semiconductors</p>
+                                    <p>Vehicle crash simulation</p>
+                                    <p>In-vehicle scheduling and route optimization</p>
+                                </li>
+                                <li>
+                                    <h5>Chemistry</h5>
+                                    <p>Low-energy fertilizer production</p>
+                                    <p>Development of efficient catalysts</p>
+                                    <p>Acceleration of product development</p>
+                                </li>
+                                <li>
+                                    <h5>Aviation and Aerospace</h5>
+                                    <p>Development of high-sensitivity, lightweight materials</p>
+                                    <p>Optimization of composite wingtip design</p>
+                                    <p>Aircraft fluid dynamics simulation</p>
+                                </li>
+                                <li>
+                                    <h5>Electronics and Semiconductors</h5>
+                                    <p>Placement and Routing Optimization</p>
+                                    <p>Deposition/Etching Process Modeling</p>
+                                    <p>Multi-domain Simulation</p>
+                                </li>
+                                <li>
+                                    <h5>Healthcare &amp; Life Sciences</h5>
+                                    <p>Drug Discovery and Lead Optimization</p>
+                                    <p>mRNA and Protein Structure Prediction</p>
+                                </li>
+                            </ul>
+                        </div>
                     </div>
+                    <script>
+                        /* Business model : 육각형 ↔ 상세카드 연동 */
+                        document.addEventListener('DOMContentLoaded', function () {
+                            var box = document.querySelector('.company_cont02');
+                            if (!box) return;
+                            var els = [].slice.call(box.querySelectorAll('[data-key]'));
+                            els.forEach(function (el) {
+                                var key = el.getAttribute('data-key');
+                                el.addEventListener('mouseenter', function () {
+                                    box.classList.add('bm_on');
+                                    els.forEach(function (o) { o.classList.toggle('active', o.getAttribute('data-key') === key); });
+                                });
+                                el.addEventListener('mouseleave', function () {
+                                    box.classList.remove('bm_on');
+                                    els.forEach(function (o) { o.classList.remove('active'); });
+                                });
+                            });
+                        });
+                    </script>
+
 
                     <!--03-->
                     <div class="cont_box company_cont03" id="leadership">
@@ -347,13 +459,54 @@
                         </p>
                     </div>
 
-                    <!--04-->
+                                        <!--04-->
                     <div class="cont_box company_cont04" id="roadmap">
-                        <h4>Roadmap</h4>
-                        <p class="txt">
-                            Please enter a description.
-                        </p>
+                        <h4 data-aos="fade-up" data-aos-duration="1500"><em>ORIENTOM</em> Roadmap to 2030</h4>
+
+                        <!-- Vision / Mission / Core value -->
+                        <ul class="rm_vmv" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="100">
+                            <li class="vision">
+                                <span class="lb">Vision</span>
+                                <p>Global Quantum<br/>Software company</p>
+                            </li>
+                            <li class="mission">
+                                <span class="lb">Mission</span>
+                                <p>Service cutting-edge Quantum<br/>applications across industries</p>
+                            </li>
+                            <li class="value">
+                                <span class="lb">Core value</span>
+                                <div class="circles"><span>Passion</span><span>Challenge</span><span>Ownership</span></div>
+                            </li>
+                        </ul>
+
+                        <!-- 2030 로드맵 -->
+                        <div class="rm_quad" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="150">
+                            <ul>
+                                <li class="q1">
+                                    <span class="no">01</span>
+                                    <strong>Atom Q<sup>™</sup></strong>
+                                    <p>Quantum Software Platform</p>
+                                </li>
+                                <li class="q2">
+                                    <span class="no">02</span>
+                                    <strong>Atom Q<sup>·Hub</sup></strong>
+                                    <p>Quantum Cloud Hub</p>
+                                </li>
+                                <li class="q3">
+                                    <span class="no">03</span>
+                                    <strong>Atom Q<sup>·One</sup></strong>
+                                    <p>Quantum Computing</p>
+                                </li>
+                                <li class="q4">
+                                    <span class="no">04</span>
+                                    <strong>Atom Q<sup>·Fund</sup></strong>
+                                    <p>Quantum Venture Fund</p>
+                                </li>
+                            </ul>
+                            <div class="rm_year"><span>2030</span></div>
+                        </div>
                     </div>
+
 
                     <!--05-->
                     <div class="cont_box company_cont05" id="partners">

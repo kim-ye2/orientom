@@ -55,7 +55,7 @@ address,caption,cite,code,dfn,th,var {
 	font-style:normal;
 	font-weight:normal;
 }
-ul {
+ol, ul {
 	list-style:none;
 }
 a {
